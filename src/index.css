@@ -1,13 +1,313 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  font-family: poppins, sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background-color: black;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+}
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.navbar img {
+  height: 60px;
+  margin-left: 20px;
+  background-color: #1e1e1e;
+}
+
+.navbar p {
+  /* margin-left: auto; */
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.navbar button {
+  margin-left: auto;
+  margin-right: 20px;
+  padding: 10px 20px;
+  background-color: #1e1e1e;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.sidebar {
+  width: 450px;
+  /* height: calc(100vh - 60px); */
+  background-color: black;
+  /* position: fixed; */
+  top: 60px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  margin-bottom: 3rem;
+}
+
+.accordian {
+  height: auto;
+  width: 410px;
+  margin: 10px 20px;
+  color: white;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+}
+
+.accordian-header {
+  height: 60px;
+  color: white;
+  margin: 10px 20px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  font-size: large;
+}
+
+.accordian-header button {
+  margin-left: auto;
+  margin-right: 20px;
+  font-size: large;
+  background-color: #1e1e1e;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.sort-open {
+  padding-left: 10px;
+  height: 200px;
+  margin: 10px 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1e1e;
+  overflow-y: auto;
+}
+
+.sort-open::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sort-open::-webkit-scrollbar-track {
+  background: #1e1e1e; /* The area behind the thumb */
+  border-radius: 6px;
+}
+
+.sort-open::-webkit-scrollbar-thumb {
+  background: #9b9b9b;
+  border-radius: 6px; /* Rounded corners for the thumb */
+  border: 1px solid black;
+}
+
+.sort-close {
+  display: none;
+}
+
+.sort-open label {
+  padding-bottom: 30px;
+  display: flex;
+  cursor: pointer;
+}
+
+.sort-open p {
+  padding-left: 20px;
+}
+
+.sort-open input {
+  width: 15px;
+  /* height: 15px; */
+  cursor: pointer;
+}
+
+.name-filter-open {
+  padding-left: 10px;
+  height: 200px;
+  margin: 10px 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1e1e;
+  overflow-y: auto;
+}
+
+.name-filter-open::-webkit-scrollbar {
+  width: 6px;
+}
+
+.name-filter-open::-webkit-scrollbar-track {
+  background: #1e1e1e; /* The area behind the thumb */
+  border-radius: 6px;
+}
+
+.name-filter-open::-webkit-scrollbar-thumb {
+  background: #9b9b9b;
+  border-radius: 6px; /* Rounded corners for the thumb */
+  border: 1px solid black;
+}
+
+.name-filter-open label {
+  padding-bottom: 30px;
+  gap: 1rem;
+  /* display: flex; */
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  padding-bottom: 15px;
+}
+
+.name-filter-open p {
+  padding-left: 20px;
+}
+
+.name-filter-close {
+  display: none;
+}
+
+.searchbar {
+  width: 90%;
+  height: 40px;
+  background-color: black;
+  border: 1px solid #9b9b9b;
+  color: #9b9b9b;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  display: flex;
+  /* align-items: center; */
+}
+
+.searchbar input {
+  width: 100%;
+  height: 40px;
+  border-radius: 5px;
+  background-color: black;
+  color: #9b9b9b;
+  border: none;
+  outline: none;
+  padding-left: 10px;
+}
+
+.nft-card {
+  width: 250px;
+  height: 350px;
+  background-color: #1e1e1e;
+  border-radius: 15px;
+  margin: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+}
+
+.nft-card img {
+  width: 100%;
+  height: 70%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.nft-card p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.nft-info {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  /* margin-top: auto; */
+  background-color: #1e1e1e;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+
+.nft-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.hide {
+  display: none;
+}
+
+.details-card {
+  width: 600px;
+  height: 550px;
+  background-color: #1e1e1e;
+  border-radius: 15px;
+  margin: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 8px 8px 16px #9b9b9b;
+}
+
+.details-card img {
+  width: 100%;
+  height: 75%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.details-card p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.details-info {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  /* margin-top: auto; */
+  background-color: #1e1e1e;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+
+.detailStyle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.back-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1e1e1e;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
 }
